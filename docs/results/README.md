@@ -41,3 +41,4 @@ npm test
 - `lint.txt`：lint 完整输出
 - `test.txt`：测试完整输出
 - `make_screenshot.py`：将上述输出渲染为结果截图的脚本（可选，便于复现）
+- 结果截图：`../../images/selftest-result.png`（lint 0 告警、测试 1 passing）
