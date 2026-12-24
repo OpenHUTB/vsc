@@ -40,3 +40,4 @@ npm test
 - `env.txt`：Node / npm 版本
 - `lint.txt`：lint 完整输出
 - `test.txt`：测试完整输出
+- `make_screenshot.py`：将上述输出渲染为结果截图的脚本（可选，便于复现）
