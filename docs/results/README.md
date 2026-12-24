@@ -1,0 +1,42 @@
+# 本地环境与自测记录
+
+## 环境
+
+| 项 | 版本 / 说明 |
+| --- | --- |
+| 操作系统 | Windows x64 |
+| Node.js | v20.20.2 |
+| npm | 10.8.2 |
+| VS Code 测试版本 | 1.151.1（`@vscode/test-electron` 自动下载） |
+
+## 执行命令与结果
+
+### 1. 依赖安装
+
+```shell
+npm install
+```
+
+### 2. 静态检查（lint）
+
+```shell
+npm run lint
+```
+
+结果：退出码 0，0 error / 0 warning。完整输出见 `lint.txt`。
+
+### 3. 单元测试
+
+```shell
+npm test
+```
+
+结果：退出码 0，`1 passing`（Sample test）。完整输出见 `test.txt`。
+
+> 说明：测试日志中出现的 MCP 列表 `-32603` 报错来自临时测试用 VS Code 环境（policy-context-unavailable），与本扩展代码无关，不影响测试结论。
+
+## 结果文件
+
+- `env.txt`：Node / npm 版本
+- `lint.txt`：lint 完整输出
+- `test.txt`：测试完整输出

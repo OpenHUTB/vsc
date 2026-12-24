@@ -1,0 +1,113 @@
+
+> hutb@0.1.3 pretest
+> npm run lint
+
+
+> hutb@0.1.3 lint
+> eslint extension.js test/**/*.js
+
+
+> hutb@0.1.3 test
+> vscode-test
+
+- Resolving version...
+√ Validated version: 1.151.1
+√ Found existing install in D:\桌面\ouyang\vscode_ext\.vscode-test\vscode-win32-x64-archive-1.151.1
+
+[main 2026-12-24T18:32:09.566Z] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: D:\桌面\ouyang\vscode_ext\.vscode-test\vscode-win32-x64-archive-1.151.1\5333c1dd67\resources\app\node-compile-cache\main, active: D:\桌面\ouyang\vscode_ext\.vscode-test\vscode-win32-x64-archive-1.151.1\5333c1dd67\resources\app\node-compile-cache\main\v24.22.3-x64-c7cbf323)
+[main 2026-12-24T18:32:09.595Z] StorageMainService: creating application shared storage
+[main 2026-12-24T18:32:09.716Z] [shared storage] Creating shared storage database at ':memory:' (wasCreated: true)
+[main 2026-12-24T18:32:09.716Z] [shared storage] Initializing fallback application storage (path: in-memory)
+[main 2026-12-24T18:32:09.766Z] [shared storage] Fallback application storage initialized with 3 items
+[main 2026-12-24T18:32:09.767Z] update#setState disabled
+[main 2026-12-24T18:32:09.767Z] update#ctor - updates are disabled by the environment
+Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+[RemoteAgentHost] Reconciling: desired=[], current=[]
+[AgentHost:renderer] Acquiring MessagePort to agent host...
+[main 2026-12-24T18:32:10.937Z] AgentHostProcessManager: agent host started
+[ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey=undefined conversationKey=undefined modelTarget=undefined storageKey="chat.currentLanguageModel.panel" widgetViewKind="view"
+[AgentHost:renderer] MessagePort acquired, creating client...
+[AgentPluginRepositoryService] Both old and new agent-plugins directories exist; skipping directory migration
+Loading development extension at d:\桌面\ouyang\vscode_ext
+Started local extension host with pid 16792.
+[AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+[RemoteAgentHostProtocol] Sending initialize: address=local clientId=c893d366-3bf8-49e0-93ab-32ec16704b0f requestId=1
+[RemoteAgentHostProtocol] Initialized: address=local clientId=c893d366-3bf8-49e0-93ab-32ec16704b0f durationMs=2404
+[AgentHost:renderer] Protocol connection established; clientId=c893d366-3bf8-49e0-93ab-32ec16704b0f
+[CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-22405124-aca2-4184-8d58-9ca74695709c" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+[RemoteAgentHost] Reconciling: desired=[], current=[]
+[ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-22405124-aca2-4184-8d58-9ca74695709c" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+[CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[CloudSandboxApi] No 'github' session with scopes [read:user, user:email, repo, workflow]
+[CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[AgentHost] No signed-in session resolved for resource: https://api.github.com
+[RemoteAgentHostProtocol] Request 10 failed: {
+  code: -32603,
+  message: 'Error: Could not list installed MCP servers. (refused: policy-context-unavailable)\n' +
+    '    at KK.resultError (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:661:50760)\n' +
+    '    at KK.getMcpInstallations (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:661:47697)\n' +
+    '    at KK.list (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:661:24305)\n' +
+    '    at async ac._handleCatalogManagementRequest (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:1708:190830)'
+}
+[AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts { code: -32603 }
+[RemoteAgentHost] Reconciling: desired=[], current=[]
+[RemoteAgentHostProtocol] Request 12 failed: {
+  code: -32603,
+  message: 'Error: Could not list installed MCP servers. (refused: policy-context-unavailable)\n' +
+    '    at KK.resultError (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:661:50760)\n' +
+    '    at KK.getMcpInstallations (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:661:47697)\n' +
+    '    at KK.list (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:661:24305)\n' +
+    '    at async ac._handleCatalogManagementRequest (file:///d:/%E6%A1%8C%E9%9D%A2/ouyang/vscode_ext/.vscode-test/vscode-win32-x64-archive-1.151.1/5333c1dd67/resources/app/out/vs/platform/agentHost/node/agentHostMain.js:1708:190830)'
+}
+[AgentHostCustomizationMarketplace] Unable to load session-bound SDK installation receipts { code: -32603 }
+[ChatModelSelection] event=no-model-at-toolbar-build surface="workbench" sessionKey="agent-host-copilotcli" conversationKey="agent-host-copilotcli:/untitled-22405124-aca2-4184-8d58-9ca74695709c" modelTarget="agent-host-copilotcli" storageKey="chat.currentLanguageModel.panel.agent-host-copilotcli" widgetViewKind="view"
+[main 2026-12-24T18:32:15.122Z] [AgentHost:stderr] (node:32176) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+
+Settings Sync: Account status changed from uninitialized to unavailable
+
+  Extension Test Suite
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+[AgentHost] No signed-in session resolved for resource: https://api.github.com/repos
+    √ Sample test
+  1 passing (125ms)
+[main 2026-12-24T18:32:15.732Z] Extension host with pid 16792 exited with code: 0, signal: unknown.
+Exit code:   0

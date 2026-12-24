@@ -168,7 +168,7 @@ function activate(context) {
                 const methodMatch = linePrefix.match(/(\w+)\.(\w+)\s*\(/);
                 if (!methodMatch) return null;
 
-                const [_, className, methodName] = methodMatch;
+                const [, className, methodName] = methodMatch;
                 const classData = apiDefinition.classes[className];
                 if (!classData || !classData.methods[methodName]) return null;
 
