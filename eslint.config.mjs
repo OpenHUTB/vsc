@@ -1,7 +1,8 @@
 import globals from "globals";
 
 export default [{
-    files: ["**/*.js"],
+    ignores: ["node_modules/**", ".vscode-test/**", "**/out/**"],
+    files: ["extension.js", "test/**/*.js", "utils/**/*.js"],
     languageOptions: {
         globals: {
             ...globals.commonjs,
